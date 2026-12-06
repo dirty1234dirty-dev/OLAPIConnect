@@ -32,7 +32,7 @@ Codex, Claude Code, Gemini CLI and OpenCode each read a different config format 
 
 Connect turns that into one button. It signs in to your OlithmRouter account, creates or reuses an API key for the group you pick, and merges only the connection fields into the file each tool expects — your other providers, hooks, MCP servers and comments stay as they are.
 
-- **One app, four clients, six surfaces** — Codex, Claude Code and OpenCode have both a CLI and a desktop app; Gemini CLI is CLI-only. Connect detects which ones you have and configures the ones you choose.
+- **One app, four clients, seven surfaces** — Codex, Claude Code and OpenCode have both a CLI and a desktop app; Gemini CLI is CLI-only. Connect detects which ones you have and configures the ones you choose.
 - **One-click configure** — sign in, pick a group and a model, press the button. No key copying, no manual edits, no environment variables to hand-write.
 - **Your setup survives** — every file is backed up before it is touched, and only the fields Connect owns are replaced.
 - **Models you can actually call** — the picker is built from the live catalog and your group, not from a hard-coded list, and it refreshes on every launch.
