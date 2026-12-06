@@ -70,6 +70,15 @@ Point the Base URL at OlithmRouter, add your API key, and leave everything else 
 | Gemini | `https://hk.olithm.com/v1beta` | Gemini CLI, Google GenAI SDK |
 
 ```bash
+<!-- community-badges:start -->
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/dirty1234dirty-dev/OLAPIConnect?style=flat-square"></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-8B5CF6?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=OLAPIConnect"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+</p>
+<!-- community-badges:end -->
+
 # OpenAI-compatible (macOS / Linux; on Windows PowerShell use $env:NAME="value")
 export OPENAI_BASE_URL="https://hk.olithm.com/v1"
 export OPENAI_API_KEY="sk-..."
@@ -145,6 +154,28 @@ Get `Olithm.exe` from [Releases](https://github.com/dirty1234dirty-dev/OLAPIConn
 </div>
 
 ---
+
+<!-- community:start -->
+## Contributors and community
+
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/OLAPIConnect&max=100&columns=14" alt="OlithmRouter Connect contributors" />
+  </a>
+</p>
+
+[Full contributor list](https://github.com/dirty1234dirty-dev/OLAPIConnect/graphs/contributors) · [Series contributors wall](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
+
+This repository is a documentation and download mirror; source code and binaries are governed by the product license.
+
+- [Contributing](CONTRIBUTING.md): bug reports, documentation fixes, examples, and pull requests
+- [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional and welcoming
+- [Security policy](SECURITY.md): report vulnerabilities privately, never in a public issue
+- [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, sponsor the project
+- [Discussions](https://github.com/dirty1234dirty-dev/OLAPIConnect/discussions): ask questions, share usage, vote on the roadmap
+
+If this project saves you time, star it, share it with someone who needs it, or support maintenance through [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect).
+<!-- community:end -->
 
 <details>
 <summary>🔎 關鍵詞 / Keywords：LLM API 中轉站客戶端 · 一鍵配置 Codex / Claude Code / Gemini CLI（點開展開）</summary>
