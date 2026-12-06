@@ -8,7 +8,7 @@
 
   <h1>OlithmRouter Connect</h1>
 
-  <h3>One-click setup for the OlithmRouter gateway in Codex, Claude Code, Gemini CLI and OpenCode</h3>
+  <h3>One-click setup for the OlithmRouter gateway in Codex, Claude Code, Claude Desktop, Gemini CLI, OpenCode, CodeBuddy and Kimi Code</h3>
 
   <p>A free Windows desktop client. Sign in, pick a group and a model, press <b>One-click configure</b> — Connect writes the config files, backs up what was there, and remembers your choices. A built-in chat lets you test the gateway before touching any config.</p>
 
@@ -17,7 +17,7 @@
     <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/dirty1234dirty-dev/OLAPIConnect?style=flat-square&labelColor=0D1117"></a>
     <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/dirty1234dirty-dev/OLAPIConnect/total?style=flat-square&labelColor=0D1117"></a>
     <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white">
-    <img alt="Size" src="https://img.shields.io/badge/download-16.7%20MB-2EA043?style=flat-square">
+    <img alt="Size" src="https://img.shields.io/badge/download-17.5%20MB-2EA043?style=flat-square">
     <img alt="Client price" src="https://img.shields.io/badge/client-free-2EA043?style=flat-square">
   </p>
 
@@ -32,7 +32,7 @@ Codex, Claude Code, Gemini CLI and OpenCode each read a different config format 
 
 Connect turns that into one button. It signs in to your OlithmRouter account, creates or reuses an API key for the group you pick, and merges only the connection fields into the file each tool expects — your other providers, hooks, MCP servers and comments stay as they are.
 
-- **One app, four clients, seven surfaces** — Codex, Claude Code and OpenCode have both a CLI and a desktop app; Gemini CLI is CLI-only. Connect detects which ones you have and configures the ones you choose.
+- **One app, seven clients** — Codex, Claude Code, Claude Desktop, Gemini CLI, OpenCode, CodeBuddy and Kimi Code. Connect detects which ones you have and configures the ones you choose.
 - **One-click configure** — sign in, pick a group and a model, press the button. No key copying, no manual edits, no environment variables to hand-write.
 - **Your setup survives** — every file is backed up before it is touched, and only the fields Connect owns are replaced.
 - **Models you can actually call** — the picker is built from the live catalog and your group, not from a hard-coded list, and it refreshes on every launch.
@@ -45,7 +45,7 @@ The window has three parts, and the setup page is the home screen.
 
 | Pane | What is there |
 | --- | --- |
-| **Setup** (home) | Your balance, one card per client (Codex, Claude Code, Gemini CLI, OpenCode), each with a configuration status, a group picker, a model picker, **One-click configure**, and launch buttons for the terminal or the desktop app |
+| **Setup** (home) | Your balance, one card per client (Codex, Claude Code, Claude Desktop, Gemini CLI, OpenCode, CodeBuddy, Kimi Code), each with a configuration status, a group picker, a model picker, **One-click configure**, and launch buttons for the terminal or the desktop app |
 | **Chat** | A streaming conversation against the gateway, a local conversation list, a stop button, and three starter prompts |
 | **Account** | Username, balance with a manual refresh, top-up, API-key management and sign-out |
 
@@ -65,17 +65,17 @@ The window has three parts, and the setup page is the home screen.
 Download `Olithm.exe` from [Releases](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest). It is a single portable executable: no installer and no background service. Put it wherever you like and run it.
 
 <p align="center">
-  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest/download/Olithm.exe"><img src="https://img.shields.io/badge/download-Olithm.exe%20v1.2.3-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download Olithm.exe"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest/download/Olithm.exe"><img src="https://img.shields.io/badge/download-Olithm.exe%20v1.2.4-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download Olithm.exe"></a>
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect"><img src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
 ### Verify your download
 
-Current release: **v1.2.3**, 16,713,216 bytes. Compare the hash before you run it:
+Current release: **v1.2.4**, 18,364,928 bytes. Compare the hash before you run it:
 
 ```powershell
 Get-FileHash .\Olithm.exe -Algorithm SHA256
-# expected: 055084a2f29fd3ddaafdf5cc31b07ffb10f0c0a31111fc375388b63c6d0c9305
+# expected: d8dd98ec4eed1fe93f5844beab32aaa640f5a44c0ce702ffea774bc372c3d40e
 ```
 
 ### First launch
@@ -104,8 +104,11 @@ The executable is not code-signed, so Windows SmartScreen may show **“Windows 
 | **Claude Code** (CLI + Claude desktop app) | `~/.claude/settings.json`; `%APPDATA%\Claude\claude_desktop_config.json` when that file exists | Anthropic Messages | `env` block: Base URL, auth token, model slots |
 | **Gemini CLI** | `~/.gemini/.env`, `~/.gemini/settings.json` | Gemini native `v1beta` | Base URL and API key |
 | **OpenCode** (CLI + desktop app) | `~/.config/opencode/opencode.jsonc` (or `.json`) | OpenAI-compatible | `provider` block with Base URL, key and model |
+| **Claude Desktop** | `%LOCALAPPDATA%\Claude-3p\configLibrary` gateway profile; `deploymentMode` in both Claude config files | Anthropic Messages | 3p deployment: gateway URL, key and model list |
+| **CodeBuddy** | `~/.codebuddy/models.json`, `~/.codebuddy/settings.json` | OpenAI-compatible | Custom model entry plus the default model |
+| **Kimi Code** | `~/.kimi-code/config.toml` | OpenAI-compatible | `providers.olithm`, `models` and `default_model` |
 
-Connect points the clients at the **Hong Kong direct node**, the lowest-latency entry point from mainland China; it needs no domain or TLS setup on your side. The public `https://hk.olithm.com/v1` endpoints serve the same gateway if you prefer a hostname — see [Using the API without the client](#manual-setup).
+Codex, Claude Code, Gemini CLI and OpenCode are pointed at the **Hong Kong direct node** (`http://103.219.192.34`), the lowest-latency entry point from mainland China. Claude Desktop, CodeBuddy and Kimi Code use the TLS endpoint `https://hk.olithm.com`; both serve the same gateway — see [Using the API without the client](#manual-setup).
 
 ### One-click configuration that keeps your setup
 
@@ -113,6 +116,7 @@ Connect points the clients at the **Hong Kong direct node**, the lowest-latency 
 - **A bad file cannot become a half-written file.** If an existing JSON file cannot be parsed, Connect starts from an empty object — with the backup already on disk — instead of guessing.
 - **One key per group, created for you.** After sign-in, Connect creates or reuses a key named `OLAPI 一键接入` for the group you selected, so keys never mix across groups.
 - **Claude Code is mapped properly.** Every Claude model slot (Opus, Sonnet, Haiku, Fable and the small/fast slot) is pointed at a model the gateway actually serves, and titles/summaries use a cheap model so a long session is not billed at frontier prices.
+- **Claude Desktop is a separate switch.** The desktop app does not read Claude Code's files: Connect writes a gateway profile into the Claude-3p config library and sets `deploymentMode` to `3p`, which is how the app expects a third-party gateway.
 - **The key never touches the command line.** The config writer receives it through an environment variable, never as an argument and never as a file in the install directory.
 
 ### Groups and models
@@ -213,7 +217,7 @@ More setup guides for OpenClaw and cc-switch are in the [API docs](https://olith
 <details>
 <summary><strong>Which tools does Connect support?</strong></summary>
 
-Codex (CLI and desktop app), Claude Code (CLI and Claude desktop app), Gemini CLI, and OpenCode (CLI and desktop app). Each has its own card on the setup page, and Connect only shows launch buttons for tools it actually finds on your machine.
+Codex (CLI and desktop app), Claude Code, Claude Desktop, Gemini CLI, OpenCode (CLI and desktop app), CodeBuddy and Kimi Code. Each has its own card on the setup page, and Connect only shows launch buttons for tools it actually finds on your machine.
 </details>
 
 <details>

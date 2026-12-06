@@ -8,7 +8,7 @@
 
   <h1>OlithmRouter Connect</h1>
 
-  <h3>一键把 OlithmRouter 中转接入 Codex、Claude Code、Gemini CLI 与 OpenCode</h3>
+  <h3>一键把 OlithmRouter 中转接入 Codex、Claude Code、Claude Desktop、Gemini CLI、OpenCode、CodeBuddy 与 Kimi Code</h3>
 
   <p>免费的 Windows 桌面客户端。登录、选分组与模型、按「一键配置」——配置文件由 Connect 写好，原文件先备份，选择会记住。内置对话窗口，不用碰任何配置文件就能先测试中转。</p>
 
@@ -17,7 +17,7 @@
     <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/dirty1234dirty-dev/OLAPIConnect?style=flat-square&labelColor=0D1117"></a>
     <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img alt="下载次数" src="https://img.shields.io/github/downloads/dirty1234dirty-dev/OLAPIConnect/total?style=flat-square&labelColor=0D1117"></a>
     <img alt="平台" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white">
-    <img alt="文件大小" src="https://img.shields.io/badge/download-16.7%20MB-2EA043?style=flat-square">
+    <img alt="文件大小" src="https://img.shields.io/badge/download-17.5%20MB-2EA043?style=flat-square">
     <img alt="客户端价格" src="https://img.shields.io/badge/client-free-2EA043?style=flat-square">
   </p>
 
@@ -32,7 +32,7 @@ Codex、Claude Code、Gemini CLI 与 OpenCode 各读一种配置格式：TOML、
 
 Connect 把这件事变成一颗按钮。它登录你的 OlithmRouter 账号，为你选的分组创建或复用密钥，然后只把「连接相关」的字段合并进各工具自己的配置文件——你原有的其他供应商、hooks、MCP 服务器与注释都保持原样。
 
-- **一个程序、四个客户端、七个界面** — Codex、Claude Code、OpenCode 都有 CLI 与桌面版，Gemini CLI 只有命令行。Connect 会检测你装了哪些，只配置你选的那一个。
+- **一个程序、七个客户端** — Codex、Claude Code、Claude Desktop、Gemini CLI、OpenCode、CodeBuddy 与 Kimi Code。Connect 会检测你装了哪些，只配置你选的那一个。
 - **一键配置** — 登录、选分组与模型、按下按钮。不用复制密钥、不用手改配置、不用自己写环境变量。
 - **原有配置不会消失** — 每个文件在改动前都先备份，且只替换 Connect 负责的字段。
 - **只列出真的能调用的模型** — 模型菜单由实时目录与你的分组生成，不是写死的清单，且每次启动都会重新拉取。
@@ -45,7 +45,7 @@ Connect 把这件事变成一颗按钮。它登录你的 OlithmRouter 账号，�
 
 | 页面 | 内容 |
 | --- | --- |
-| **接入**（首页） | 钱包余额；Codex、Claude Code、Gemini CLI、OpenCode 各一张卡片，显示配置状态、分组菜单、模型菜单、**一键配置**，以及终端／桌面版启动按钮 |
+| **接入**（首页） | 钱包余额；Codex、Claude Code、Claude Desktop、Gemini CLI、OpenCode、CodeBuddy、Kimi Code 各一张卡片，显示配置状态、分组菜单、模型菜单、**一键配置**，以及终端／桌面版启动按钮 |
 | **对话** | 对中转站的流式对话、本机对话记录、停止按钮与三个起始提示 |
 | **账号** | 用户名、余额与手动刷新、充值、管理 API 密钥、退出登录 |
 
@@ -65,17 +65,17 @@ Connect 把这件事变成一颗按钮。它登录你的 OlithmRouter 账号，�
 从 [Releases](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest) 下载 `Olithm.exe`。它是单一免安装可执行文件：没有安装程序、没有常驻服务。放在哪里都行，直接运行。
 
 <p align="center">
-  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest/download/Olithm.exe"><img src="https://img.shields.io/badge/download-Olithm.exe%20v1.2.3-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Olithm.exe"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest/download/Olithm.exe"><img src="https://img.shields.io/badge/download-Olithm.exe%20v1.2.4-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Olithm.exe"></a>
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect"><img src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官网"></a>
 </p>
 
 ### 校验下载
 
-当前版本：**v1.2.3**，16,713,216 字节。运行前先比对哈希：
+当前版本：**v1.2.4**，18,364,928 字节。运行前先比对哈希：
 
 ```powershell
 Get-FileHash .\Olithm.exe -Algorithm SHA256
-# 预期值：055084a2f29fd3ddaafdf5cc31b07ffb10f0c0a31111fc375388b63c6d0c9305
+# 预期值：d8dd98ec4eed1fe93f5844beab32aaa640f5a44c0ce702ffea774bc372c3d40e
 ```
 
 ### 第一次启动
@@ -104,8 +104,11 @@ Get-FileHash .\Olithm.exe -Algorithm SHA256
 | **Claude Code**（CLI＋Claude 桌面版） | `~/.claude/settings.json`；若存在则一并写 `%APPDATA%\Claude\claude_desktop_config.json` | Anthropic Messages | `env` 区块：Base URL、验证令牌、各模型字段 |
 | **Gemini CLI** | `~/.gemini/.env`、`~/.gemini/settings.json` | Gemini 原生 `v1beta` | Base URL 与 API 密钥 |
 | **OpenCode**（CLI＋桌面版） | `~/.config/opencode/opencode.jsonc`（或 `.json`） | OpenAI 兼容 | `provider` 区块：Base URL、密钥与模型 |
+| **Claude Desktop** | `%LOCALAPPDATA%\Claude-3p\configLibrary` 网关配置；两个 Claude 配置文件的 `deploymentMode` | Anthropic Messages | 3p 部署：网关地址、密钥与模型清单 |
+| **CodeBuddy** | `~/.codebuddy/models.json`、`~/.codebuddy/settings.json` | OpenAI 兼容 | 自定义模型条目＋默认模型 |
+| **Kimi Code** | `~/.kimi-code/config.toml` | OpenAI 兼容 | `providers.olithm`、`models` 与 `default_model` |
 
-Connect 会把客户端指向**香港直连节点**——中国内地延迟最低的入口，你这边不需要处理域名或 TLS。若偏好使用域名，公开的 `https://hk.olithm.com/v1` 是同一套中转，详见[不用客户端直接接 API](#manual-setup)。
+Codex、Claude Code、Gemini CLI 与 OpenCode 会指向**香港直连节点**（`http://103.219.192.34`）——中国内地延迟最低的入口；Claude Desktop、CodeBuddy 与 Kimi Code 走 TLS 端点 `https://hk.olithm.com`。两者是同一套中转，详见[不用客户端直接接 API](#manual-setup)。
 
 ### 一键配置，但不破坏原有配置
 
@@ -113,6 +116,7 @@ Connect 会把客户端指向**香港直连节点**——中国内地延迟最�
 - **坏文件不会被写成半个文件。** 既有 JSON 若解析不了，Connect 会从空对象重新开始（备份已在磁盘上），而不是硬猜。
 - **一个分组一把密钥，自动创建。** 登录后，Connect 会为你选的分组创建或复用名为 `OLAPI 一键接入` 的密钥，密钥不会跨分组混用。
 - **Claude Code 正确映射。** Claude 的每个模型字段（Opus、Sonnet、Haiku、Fable 与小模型字段）都会指向中转站实际提供的模型；标题与摘要走便宜模型，长对话不会按旗舰价格计费。
+- **Claude Desktop 是独立开关。** 桌面版不读 Claude Code 的配置文件：Connect 会把网关配置写进 Claude-3p 的 config library，并把 `deploymentMode` 设成 `3p`，这才是桌面版接受第三方网关的方式。
 - **密钥不经过命令行。** 写配置的程序通过环境变量取得密钥，不会出现在参数列表，也不会被写进安装目录的任何文件。
 
 ### 分组与模型
@@ -213,7 +217,7 @@ OpenClaw 与 cc-switch 的接入说明在 [API 文档](https://olithm.com/docs?u
 <details>
 <summary><strong>Connect 支持哪些工具？</strong></summary>
 
-Codex（CLI 与桌面版）、Claude Code（CLI 与 Claude 桌面版）、Gemini CLI、OpenCode（CLI 与桌面版）。每个工具在设置页都有自己的卡片，Connect 只会为它真的在你电脑上找到的工具显示启动按钮。
+Codex（CLI 与桌面版）、Claude Code、Claude Desktop、Gemini CLI、OpenCode（CLI 与桌面版）、CodeBuddy 与 Kimi Code。每个工具在设置页都有自己的卡片，Connect 只会为它真的在你电脑上找到的工具显示启动按钮。
 </details>
 
 <details>
