@@ -26,7 +26,7 @@
 
 ## OlithmRouter 是什麼
 
-**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)** 是 OLITHM 自營的**統一 LLM API 中轉站**：**一個 API Key、一個 Base URL**，同一個域名原生支援三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 等模型，以及生圖與語音模型。
+**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)** 是 OLITHM 自營的**統一 LLM API 中轉站**：**一個 API Key、一個 Base URL**，同一個域名原生支援三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 等模型，以及生圖與語音模型。福利分組**低至官方價 0.01 倍率起**；低價與穩定渠道的主流模型常見為官方價 2–5 折。 
 
 | 特點 | 說明 |
 | --- | --- |
@@ -36,7 +36,7 @@
 | **模型絕不降級** | 請求直達已驗證上游，絕不靜默替換模型 |
 | **隱私保護** | API 金鑰、私鑰塊、郵箱、手機號、銀行卡、身分證號與 IP 在送往上游前換成佔位符，回覆時在網關還原 |
 | **計費透明** | 快取命中只收快取價；單價、分組倍率、實際扣費逐條寫入用量日誌，可匯出 CSV |
-| **低價與穩定雙通道** | 低價渠道走批量通道、穩定渠道掛多家廠商；主流模型常見為官方價 2–5 折，即時價格見[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) |
+| **低價與穩定雙通道** | 福利分組低至官方價 **0.01 倍率起**；低價渠道走批量通道、穩定渠道掛多家廠商，主流模型常見為官方價 2–5 折，即時價格見[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) |
 | **隨充隨用** | 美元計費、無最低消費、無月費、餘額不過期；支付寶 / 微信 / 加密貨幣 / Pay by Card |
 | **全球線路優化** | Cloudflare 全球節點與香港節點，國內直連、台灣香港海外皆快 |
 
@@ -117,10 +117,10 @@ OpenCode（`~/.config/opencode/opencode.json`）：
 |---|---|---|
 | **低價渠道** | 日常編程、大量呼叫 | 走批量通道所以便宜；低價分組的 24 小時可用率長期在 99% 以上 |
 | **穩定渠道** | 高精度編程、生產環境 | 背後掛多家第三方與大型廠商通道，官方接口出問題時自動切換 |
-| **福利分組** | 試用、非敏感任務 | 價格更低，但不保證可用率；**內容會提供給合作方用於模型訓練，請勿提交敏感資訊** |
+| **福利分組** | 試用、非敏感任務 | **低至官方價 0.01 倍率起**，但不保證可用率；**內容會提供給合作方用於模型訓練，請勿提交敏感資訊** |
 | **企業方案** | 週用量超過 1 Billion tokens 的團隊 | 專屬報價、接入評估與容量規劃、1 對 1 技術支持；[聯繫我們](https://www.olithm.com/support) |
 
-費用 =（輸入 tokens × 輸入單價 + 輸出 tokens × 輸出單價 + 快取 tokens × 快取單價）÷ 1,000,000 × 分組倍率。主流模型的低價 / 穩定渠道常見為官方價 2–5 折；即時價格以[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)為準。
+費用 =（輸入 tokens × 輸入單價 + 輸出 tokens × 輸出單價 + 快取 tokens × 快取單價）÷ 1,000,000 × 分組倍率。福利分組低至官方價 **0.01 倍率起**；主流模型的低價 / 穩定渠道常見為官方價 2–5 折，即時價格以[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)為準。
 
 ## 常見問題
 

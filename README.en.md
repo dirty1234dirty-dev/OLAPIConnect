@@ -26,7 +26,7 @@
 
 ## What OlithmRouter is
 
-**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)** is our own **unified LLM API gateway**: **one API key, one Base URL**. A single domain speaks three protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, MiniMax, and more, plus image and speech models.
+**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)** is our own **unified LLM API gateway**: **one API key, one Base URL**. A single domain speaks three protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, MiniMax, and more, plus image and speech models. Welfare groups go from **0.01×** the official price; mainstream models on the low-price and stable channels commonly cost 20–50% of official.
 
 | Highlight | What it means |
 | --- | --- |
@@ -36,7 +36,7 @@
 | **Models are never downgraded** | Requests reach verified upstreams directly; models are never silently swapped |
 | **Privacy protection** | API keys, private key blocks, email addresses, phone numbers, bank cards, ID numbers, and IPs are replaced with placeholders before reaching the upstream and restored in the reply |
 | **Transparent billing** | Cache hits are billed at the cache price; unit price, group multiplier, and actual charge are itemised in the usage log and exportable as CSV |
-| **Low-price and stable channels** | Low-price groups run on bulk channels; stable groups sit behind several vendors. Mainstream models commonly cost 20–50% of the official price; see the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) for live prices |
+| **Low-price and stable channels** | Welfare groups go from **0.01×** the official price; low-price groups run on bulk channels and stable groups sit behind several vendors, with mainstream models commonly costing 20–50% of the official price. See the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) for live prices |
 | **Pay as you go** | Billed in USD with no minimum spend, no monthly fee, and a balance that never expires; Alipay / WeChat Pay / crypto / Pay by Card |
 | **Global network** | Cloudflare edge nodes plus a Hong Kong node: direct access from mainland China, with low latency in Taiwan, Hong Kong, and overseas |
 
@@ -117,10 +117,10 @@ More languages and guides for OpenClaw and CC-Switch are in the [API docs](https
 |---|---|---|
 | **Low-price channel** | Everyday coding and high-volume calls | Inexpensive because it runs on bulk channels; the low-price group's 24-hour availability has stayed above 99% |
 | **Stable channel** | Precision coding and production | Backed by several third-party deployments and large vendors; switches automatically when the official API has problems |
-| **Welfare groups** | Trials and non-sensitive tasks | Cheaper, with no availability guarantee. **Content is provided to partners for model training, so never submit sensitive information** |
+| **Welfare groups** | Trials and non-sensitive tasks | **From 0.01× the official price**, with no availability guarantee. **Content is provided to partners for model training, so never submit sensitive information** |
 | **Enterprise plan** | Teams above 1 billion tokens per week | Dedicated pricing, onboarding assessment, capacity planning, and 1-on-1 support; [contact us](https://www.olithm.com/support) |
 
-Cost = (input tokens × input price + output tokens × output price + cached tokens × cache price) ÷ 1,000,000 × group multiplier. Mainstream models on the low-price and stable channels commonly cost 20–50% of the official price; the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) shows live prices.
+Cost = (input tokens × input price + output tokens × output price + cached tokens × cache price) ÷ 1,000,000 × group multiplier. Welfare groups go **from 0.01× the official price**; mainstream models on the low-price and stable channels commonly cost 20–50% of the official price, and the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) shows live prices.
 
 ## FAQ
 
