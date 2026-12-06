@@ -143,3 +143,14 @@ Get `Olithm.exe` from [Releases](https://github.com/dirty1234dirty-dev/OLAPIConn
 <div align="center">
   <sub>OlithmRouter Connect is built by <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect">OLITHM</a>. If it saves you time, a star is appreciated.</sub>
 </div>
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：LLM API 中轉站客戶端 · 一鍵配置 Codex / Claude Code / Gemini CLI（點開展開）</summary>
+
+**繁中**：API 中轉站客戶端、一鍵配置、Codex 配置工具、Claude Code 配置工具、Gemini CLI 配置工具、OpenCode 配置、便宜 API、API 網關客戶端、免翻牆、國內直連、兩岸線路優化
+
+**English**: llm api gateway client · one-click setup · codex config tool · claude code config · gemini cli config · opencode config · cheap llm api · openai compatible · claude code proxy · codex proxy · no-vpn china access
+
+</details>
