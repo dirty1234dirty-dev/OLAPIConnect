@@ -2,72 +2,72 @@
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/router-hero-dark.png">
-      <img src="assets/router-hero-light.png" alt="OlithmRouter — 統一 LLM API 中轉站" width="100%">
+      <img src="assets/router-hero-light.png" alt="OlithmRouter — unified LLM API gateway" width="100%">
     </picture>
   </a>
 
   <h1>OlithmRouter Connect</h1>
 
   <p>
-    <b>一鍵把 OlithmRouter 接入 Codex · Claude Code · Gemini CLI · OpenCode</b><br>
-    Windows 桌面客戶端，免手動改設定檔、免複製金鑰、免翻牆設定。
+    <b>One-click setup for OlithmRouter in Codex · Claude Code · Gemini CLI · OpenCode</b><br>
+    A Windows desktop client: no manual config edits, no copying keys, no proxy setup.
   </p>
 
   <p>
-    <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect"><img alt="官網" src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
-    <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/dirty1234dirty-dev/OLAPIConnect?style=flat-square&labelColor=0D1117"></a>
-    <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img alt="下載次數" src="https://img.shields.io/github/downloads/dirty1234dirty-dev/OLAPIConnect/total?style=flat-square&labelColor=0D1117"></a>
-    <img alt="平台" src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows-0078D4?style=flat-square&logo=windows&logoColor=white">
-    <img alt="費用" src="https://img.shields.io/badge/%E5%AE%A2%E6%88%B6%E7%AB%AF-%E5%85%8D%E8%B2%BB-2EA043?style=flat-square">
+    <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect"><img alt="Website" src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+    <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/dirty1234dirty-dev/OLAPIConnect?style=flat-square&labelColor=0D1117"></a>
+    <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/dirty1234dirty-dev/OLAPIConnect/total?style=flat-square&labelColor=0D1117"></a>
+    <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square&logo=windows&logoColor=white">
+    <img alt="Cost" src="https://img.shields.io/badge/client-free-2EA043?style=flat-square">
   </p>
 
-  <p><a href="README.en.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a></p>
+  <p><b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 </div>
 
-## OlithmRouter 是什麼
+## What OlithmRouter is
 
-**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)** 是 OLITHM 自營的**統一 LLM API 中轉站**：**一個 API Key、一個 Base URL**，同一個域名原生支援三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 等模型，以及生圖與語音模型。福利分組**低至官方價 0.01 倍率起**；低價與穩定渠道的主流模型常見為官方價 2–5 折。 
+**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)** is our own **unified LLM API gateway**: **one API key, one Base URL**. A single domain speaks three protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, MiniMax, and more, plus image and speech models. Welfare groups go from **0.01×** the official price; mainstream models on the low-price and stable channels commonly cost 20–50% of official.
 
-| 特點 | 說明 |
+| Highlight | What it means |
 | --- | --- |
-| **三協議，一個入口** | OpenAI `/v1`、Anthropic `/v1/messages`、Gemini `/v1beta` 在同一個域名上，網關自動互轉 |
-| **只改一行 Base URL** | 100% 協議相容，既有 SDK 與客戶端的程式碼不動 |
-| **穩定分組可用率 99%+** | 多供應商輪換兜底；只有上游真出錯（斷線、報錯、總超時）才切換，首字慢不換、不丟長上下文 |
-| **模型絕不降級** | 請求直達已驗證上游，絕不靜默替換模型 |
-| **隱私保護** | API 金鑰、私鑰塊、郵箱、手機號、銀行卡、身分證號與 IP 在送往上游前換成佔位符，回覆時在網關還原 |
-| **計費透明** | 快取命中只收快取價；單價、分組倍率、實際扣費逐條寫入用量日誌，可匯出 CSV |
-| **低價與穩定雙通道** | 福利分組低至官方價 **0.01 倍率起**；低價渠道走批量通道、穩定渠道掛多家廠商，主流模型常見為官方價 2–5 折，即時價格見[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) |
-| **隨充隨用** | 美元計費、無最低消費、無月費、餘額不過期；支付寶 / 微信 / 加密貨幣 / Pay by Card |
-| **全球線路優化** | Cloudflare 全球節點與香港節點，國內直連、台灣香港海外皆快 |
+| **Three protocols, one entry point** | OpenAI `/v1`, Anthropic `/v1/messages`, and Gemini `/v1beta` on a single domain; the gateway translates between them |
+| **Change one line of Base URL** | 100% protocol-compatible; your existing SDKs and clients stay untouched |
+| **99%+ availability on stable groups** | Multiple providers rotate as backup; failover triggers only on real upstream errors (disconnects, error responses, total timeouts). A slow first token is not a reason to switch, so long context is never thrown away |
+| **Models are never downgraded** | Requests reach verified upstreams directly; models are never silently swapped |
+| **Privacy protection** | API keys, private key blocks, email addresses, phone numbers, bank cards, ID numbers, and IPs are replaced with placeholders before reaching the upstream and restored in the reply |
+| **Transparent billing** | Cache hits are billed at the cache price; unit price, group multiplier, and actual charge are itemised in the usage log and exportable as CSV |
+| **Low-price and stable channels** | Welfare groups go from **0.01×** the official price; low-price groups run on bulk channels and stable groups sit behind several vendors, with mainstream models commonly costing 20–50% of the official price. See the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) for live prices |
+| **Pay as you go** | Billed in USD with no minimum spend, no monthly fee, and a balance that never expires; Alipay / WeChat Pay / crypto / Pay by Card |
+| **Global network** | Cloudflare edge nodes plus a Hong Kong node: direct access from mainland China, with low latency in Taiwan, Hong Kong, and overseas |
 
-## 為什麼要用 Connect
+## Why use Connect
 
-不裝客戶端也能用，改兩個環境變數或一個設定檔就行。Connect 把這一步變成一顆按鈕：登入後選好分組與模型，按「**一鍵配置**」，設定檔自動寫入；既有設定會先備份再合併，不會覆蓋你其他的供應商。
+OlithmRouter works without this client; you can set two environment variables or edit one config file by hand. Connect turns that step into a single button: sign in, choose a group and a model, press **One-click configure**, and the settings are written for you. Existing settings are backed up first and then merged, so your other providers are never overwritten.
 
-| 客戶端 | 寫入位置 | 協議 |
+| Client | Configuration written | Protocol |
 |---|---|---|
 | Codex | `~/.codex/config.toml` + `auth.json` | OpenAI Responses |
 | Claude Code | `~/.claude/settings.json` | Anthropic Messages |
-| Gemini CLI | `~/.gemini/.env` + `settings.json` | Gemini 原生 `v1beta` |
-| OpenCode | `~/.config/opencode/opencode.jsonc` | OpenAI 相容 |
+| Gemini CLI | `~/.gemini/.env` + `settings.json` | Gemini native `v1beta` |
+| OpenCode | `~/.config/opencode/opencode.jsonc` | OpenAI-compatible |
 
-## 快速開始
+## Quick start
 
-1. **註冊**：到 [olithm.com](https://olithm.com/login?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) 註冊帳號。
-2. **儲值**：進入[錢包](https://olithm.com/wallet?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)儲值（美元計費、無最低消費、餘額不過期；支援支付寶 / 微信 / 加密貨幣 / Pay by Card）。
-3. **下載 Connect**：到 [Releases](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest) 下載 `Olithm.exe`（單檔、免安裝、免 Python）。
-4. **一鍵配置**：輸入卡號或登入，選擇分組與模型，按「**一鍵配置**」。
-5. 打開 Codex / Claude Code / Gemini CLI / OpenCode 直接開始使用；按量計費，每一筆都能在[控制台](https://olithm.com/dashboard/overview?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)查明。
+1. **Register** — create an account at [olithm.com](https://olithm.com/login?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect).
+2. **Top up** — open the [wallet](https://olithm.com/wallet?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) (billed in USD, no minimum spend, balance never expires; Alipay / WeChat Pay / crypto / Pay by Card).
+3. **Download Connect** — get `Olithm.exe` from [Releases](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest). It is a single portable executable; Python is not required.
+4. **Configure** — enter a card key or sign in, choose a group and a model, then press **One-click configure**.
+5. Open Codex / Claude Code / Gemini CLI / OpenCode and start using the gateway. Usage is metered, and every request can be inspected in the [console](https://olithm.com/dashboard/overview?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect).
 
-## 不裝客戶端，手動接入
+## Manual setup without the client
 
-把 Base URL 指向 OlithmRouter、填入你的 API Key，其餘保持不變：
+Point the Base URL at OlithmRouter, add your API key, and leave everything else as it is:
 
-| 協議 | Base URL | 適用 |
+| Protocol | Base URL | For |
 |---|---|---|
-| OpenAI | `https://hk.olithm.com/v1` | Codex、OpenClaw、各類 OpenAI SDK 與相容客戶端 |
-| Anthropic | `https://hk.olithm.com`（`/v1/messages`） | Claude Code 等原生 Anthropic 客戶端 |
-| Gemini | `https://hk.olithm.com/v1beta` | Gemini CLI、Google GenAI SDK |
+| OpenAI | `https://hk.olithm.com/v1` | Codex, OpenClaw, OpenAI SDKs, and compatible clients |
+| Anthropic | `https://hk.olithm.com` (`/v1/messages`) | Claude Code and other native Anthropic clients |
+| Gemini | `https://hk.olithm.com/v1beta` | Gemini CLI, Google GenAI SDK |
 
 ```bash
 <!-- community-badges:start -->
@@ -79,7 +79,7 @@
 </p>
 <!-- community-badges:end -->
 
-# OpenAI 相容（macOS / Linux；Windows PowerShell 改用 $env:NAME="value"）
+# OpenAI-compatible (macOS / Linux; on Windows PowerShell use $env:NAME="value")
 export OPENAI_BASE_URL="https://hk.olithm.com/v1"
 export OPENAI_API_KEY="sk-..."
 
@@ -87,12 +87,12 @@ export OPENAI_API_KEY="sk-..."
 export ANTHROPIC_BASE_URL="https://hk.olithm.com"
 export ANTHROPIC_AUTH_TOKEN="sk-..."
 
-# Gemini CLI（Gemini 原生 /v1beta）
+# Gemini CLI (native /v1beta)
 export GOOGLE_GEMINI_BASE_URL="https://hk.olithm.com/v1beta"
 export GEMINI_API_KEY="sk-..."
 ```
 
-OpenCode（`~/.config/opencode/opencode.json`）：
+OpenCode (`~/.config/opencode/opencode.json`):
 
 ```json
 {
@@ -109,72 +109,72 @@ OpenCode（`~/.config/opencode/opencode.json`）：
 }
 ```
 
-更多語言範例與 OpenClaw、CC-Switch 接入教學見 [API 文檔](https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)。
+More languages and guides for OpenClaw and CC-Switch are in the [API docs](https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect).
 
-## 分組與計費
+## Groups and billing
 
-| 分組 | 適合 | 說明 |
+| Group | Best for | Notes |
 |---|---|---|
-| **低價渠道** | 日常編程、大量呼叫 | 走批量通道所以便宜；低價分組的 24 小時可用率長期在 99% 以上 |
-| **穩定渠道** | 高精度編程、生產環境 | 背後掛多家第三方與大型廠商通道，官方接口出問題時自動切換 |
-| **福利分組** | 試用、非敏感任務 | **低至官方價 0.01 倍率起**，但不保證可用率；**內容會提供給合作方用於模型訓練，請勿提交敏感資訊** |
-| **企業方案** | 週用量超過 1 Billion tokens 的團隊 | 專屬報價、接入評估與容量規劃、1 對 1 技術支持；[聯繫我們](https://www.olithm.com/support) |
+| **Low-price channel** | Everyday coding and high-volume calls | Inexpensive because it runs on bulk channels; the low-price group's 24-hour availability has stayed above 99% |
+| **Stable channel** | Precision coding and production | Backed by several third-party deployments and large vendors; switches automatically when the official API has problems |
+| **Welfare groups** | Trials and non-sensitive tasks | **From 0.01× the official price**, with no availability guarantee. **Content is provided to partners for model training, so never submit sensitive information** |
+| **Enterprise plan** | Teams above 1 billion tokens per week | Dedicated pricing, onboarding assessment, capacity planning, and 1-on-1 support; [contact us](https://www.olithm.com/support) |
 
-費用 =（輸入 tokens × 輸入單價 + 輸出 tokens × 輸出單價 + 快取 tokens × 快取單價）÷ 1,000,000 × 分組倍率。福利分組低至官方價 **0.01 倍率起**；主流模型的低價 / 穩定渠道常見為官方價 2–5 折，即時價格以[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)為準。
+Cost = (input tokens × input price + output tokens × output price + cached tokens × cache price) ÷ 1,000,000 × group multiplier. Welfare groups go **from 0.01× the official price**; mainstream models on the low-price and stable channels commonly cost 20–50% of the official price, and the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect) shows live prices.
 
-## 常見問題
+## FAQ
 
-- **額度會過期嗎？** 不會。想充就充、隨時使用，沒有訂閱或月費。
-- **我的資料會被拿去訓練模型嗎？** 低價渠道與穩定渠道不會：Prompt 與結果只用於路由、計量、計費、防濫用與技術支持，不用於訓練，也不出售。福利分組除外，請勿在其中提交敏感資訊。
-- **首字很久會換上游嗎？** 不會。只有上游真的返回錯誤（斷線、報錯、總超時）才自動切換到下一家供應商。
-- **充值後可以退款嗎？** 不支援退款，請按實際用量儲值；對帳目有疑問可聯繫客服核對。
-- **Key 安全嗎？** 金鑰只存在於你的電腦與 OlithmRouter 伺服器，不經第三方。請存放在環境變數或密鑰管理服務，勿寫入前端或提交到 Git。
+- **Does credit expire?** No. Top up whenever you like and use it whenever you like; there is no subscription or monthly fee.
+- **Is my data used for training?** Not on the low-price and stable channels: prompts and results are used only for routing, metering, billing, abuse prevention, and support. They are not used for training and are not sold. Welfare groups are the exception, so never submit sensitive information there.
+- **Does a slow first token trigger a switch?** No. The gateway switches to the next provider only when the upstream really returns an error (disconnect, error response, or total timeout).
+- **Can I get a refund after topping up?** Refunds are not supported; top up according to your expected usage. Contact support if a charge looks wrong.
+- **Is my key safe?** Keys stay on your computer and on the OlithmRouter servers; this client never sends them to a third party. Keep keys in environment variables or a secrets manager, never in front-end code or Git.
 
-## 下載
+## Download
 
-到 [Releases](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest) 下載 `Olithm.exe`：單檔、免安裝、免 Python，客戶端本身免費。
+Get `Olithm.exe` from [Releases](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest): a single portable executable, no installation, no Python. The client itself is free.
 
 <p align="center">
-  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest/download/Olithm.exe"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BC%89-Olithm.exe-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="下載 Olithm.exe"></a>
-  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect"><img src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官網"></a>
-  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E5%BB%A3%E5%A0%B4-%E5%8D%B3%E6%99%82%E5%83%B9%E6%A0%BC-2EA043?style=for-the-badge" alt="模型廣場"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest/download/Olithm.exe"><img src="https://img.shields.io/badge/download-Olithm.exe-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download Olithm.exe"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect"><img src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect"><img src="https://img.shields.io/badge/models-live%20pricing-2EA043?style=for-the-badge" alt="Model catalog"></a>
 </p>
 
-## 聯絡
+## Contact
 
-- 官網：[olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)
-- 客服（72 小時內回覆）：[www.olithm.com/support](https://www.olithm.com/support)
-- 邀請返現：[www.olithm.com/invite](https://www.olithm.com/invite)
-- QQ 3021143916 · 微信 wxid_008nf87dt6qt22 · Discord rtu70#7073 · LINE zhangkai97
+- Website: [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect)
+- Support (replies within 72 hours): [www.olithm.com/support](https://www.olithm.com/support)
+- Referral cashback: [www.olithm.com/invite](https://www.olithm.com/invite)
+- QQ 3021143916 · WeChat wxid_008nf87dt6qt22 · Discord rtu70#7073 · LINE zhangkai97
 
 ---
 
 <div align="center">
-  <sub>OlithmRouter Connect 由 <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect">OLITHM</a> 製作。如果這個工具幫上了忙，歡迎給個 Star。</sub>
+  <sub>OlithmRouter Connect is built by <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLAPIConnect">OLITHM</a>. If it saves you time, a star is appreciated.</sub>
 </div>
 
 ---
 
 <!-- community:start -->
-## 貢獻者與社群
+## Contributors and community
 
 <p align="center">
   <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/OLAPIConnect&max=100&columns=14" alt="OlithmRouter Connect 貢獻者" />
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/OLAPIConnect&max=100&columns=14" alt="OlithmRouter Connect contributors" />
   </a>
 </p>
 
-[完整貢獻名單](https://github.com/dirty1234dirty-dev/OLAPIConnect/graphs/contributors) · [系列貢獻牆](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
+[Full contributor list](https://github.com/dirty1234dirty-dev/OLAPIConnect/graphs/contributors) · [Series contributors wall](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
 
-這個倉庫是產品文件與下載鏡像，原始碼與二進位檔案依產品授權提供。
+This repository is a documentation and download mirror; source code and binaries are governed by the product license.
 
-- [參與貢獻](CONTRIBUTING.md)：問題回報、文件修正、範例補充、PR
-- [行為準則](CODE_OF_CONDUCT.md)：讓討論保持專業與友善
-- [安全性政策](SECURITY.md)：漏洞請私下回報，不要開公開 Issue
-- [支援與贊助](SUPPORT.md)：取得協助、企業合作、贊助這個專案
-- [Discussions](https://github.com/dirty1234dirty-dev/OLAPIConnect/discussions)：提問、分享用法、投票選下一批功能
+- [Contributing](CONTRIBUTING.md): bug reports, documentation fixes, examples, and pull requests
+- [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional and welcoming
+- [Security policy](SECURITY.md): report vulnerabilities privately, never in a public issue
+- [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, sponsor the project
+- [Discussions](https://github.com/dirty1234dirty-dev/OLAPIConnect/discussions): ask questions, share usage, vote on the roadmap
 
-如果這個專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) 或 [olithm.com/me](https://www.olithm.com/me)（充值額度可同時用於 OlithmRouter 中轉，也視為贊助） 支持後續維護。
+If this project saves you time, star it, share it with someone who needs it, or support maintenance through [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) or [olithm.com/me](https://www.olithm.com/me) (credit top-ups are usable through the OlithmRouter relay and count as sponsorship).
 <!-- community:end -->
 
 <details>

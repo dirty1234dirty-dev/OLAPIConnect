@@ -21,7 +21,7 @@
     <img alt="费用" src="https://img.shields.io/badge/%E5%AE%A2%E6%88%B6%E7%AB%AF-%E5%85%8D%E8%B2%BB-2EA043?style=flat-square">
   </p>
 
-  <p><a href="README.en.md">English</a> · <a href="README.md">繁體中文</a> · <b>简体中文</b></p>
+  <p><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b></p>
 </div>
 
 ## OlithmRouter 是什么
