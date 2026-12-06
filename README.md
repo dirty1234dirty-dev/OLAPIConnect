@@ -1,3 +1,5 @@
+<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b></p>
+
 # OlithmRouter Connect（原 OLAPI Connect）
 
 [![官網](https://img.shields.io/badge/官網-api.olithm.eu.cc-0a84ff?style=for-the-badge)](https://api.olithm.eu.cc)
